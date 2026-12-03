@@ -23,4 +23,4 @@ The class is a data structure library and does not include a standalone main met
 
 ## Status
 
-Coursework implementation; correctness and performance have not been independently validated.
+Developed as part of the Data Structures course at Tel Aviv University.
