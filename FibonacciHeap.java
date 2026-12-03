@@ -1,5 +1,3 @@
-// Academic project developed jointly by two students.
-
 /**
  * FibonacciHeap
  *
